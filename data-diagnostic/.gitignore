@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+diagnostic-report/
+reports/
+clients/
+deliveries/
+.venv/

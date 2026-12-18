@@ -1,0 +1,16 @@
+# One paid Data Diagnostic: who it's for and how they pay. Copy this file per client.
+# Every key except client is optional.
+client: Example NGO (made-up)
+contact_name: Rania Haddad
+contact_email: me@example.org
+language: en            # en or ar: the cover email's language
+fee: 400
+currency: USD
+invoice_number: DD-2026-001
+invoice_date: 2026-12-18 # leave out for today
+due_days: 7
+payment_instructions: |
+  Bank transfer or BrightGaza. Reply to this invoice and we'll send the details.
+  Please quote the invoice number with your payment.
+system_credit_days: 30
+call_link: https://calendar.app.google/SXSdv57c1qoqf9XJ8
