@@ -1,0 +1,57 @@
+response_id,question_id,site,gender,theme_code,theme_ar,theme_en,theme_rank,sentiment,needs_followup
+H001,Q1,D,F,HEALTH,الصحة والأدوية,Health and medicine,1,negative,1
+H001,Q1,D,F,FOOD,الغذاء,Food,2,negative,1
+H002,Q1,D,M,WASH,المياه والنظافة,"Water, sanitation and hygiene",1,negative,0
+H003,Q1,E,F,SHELTER,المأوى والسكن,Shelter and housing,1,negative,0
+H004,Q1,E,M,CASH,المساعدات النقدية,Cash assistance,1,negative,0
+H004,Q1,E,M,FOOD,الغذاء,Food,2,negative,0
+H005,Q1,D,F,PROTECTION,الحماية والأمان,Protection and safety,1,negative,1
+H005,Q1,D,F,MENTAL_HEALTH,الدعم النفسي,Mental health and psychosocial support,2,negative,1
+H005,Q1,D,F,LIVELIHOODS,العمل وسبل العيش,Work and livelihoods,3,negative,1
+H006,Q1,F,M,EDUCATION,التعليم,Education,1,negative,1
+H006,Q1,F,M,LIVELIHOODS,العمل وسبل العيش,Work and livelihoods,2,negative,1
+H006,Q1,F,M,PROTECTION,الحماية والأمان,Protection and safety,3,negative,1
+H007,Q1,F,F,HEALTH,الصحة والأدوية,Health and medicine,1,negative,1
+H007,Q1,F,F,PROTECTION,الحماية والأمان,Protection and safety,2,negative,1
+H008,Q1,E,M,ENERGY,الكهرباء والوقود,Electricity and fuel,1,negative,0
+H008,Q1,E,M,INFORMATION,المعلومات والتواصل,Information and communication,2,negative,0
+H009,Q1,D,M,LIVELIHOODS,العمل وسبل العيش,Work and livelihoods,1,neutral,0
+H009,Q1,D,M,CASH,المساعدات النقدية,Cash assistance,2,neutral,0
+H010,Q1,F,F,PROTECTION,الحماية والأمان,Protection and safety,1,negative,1
+H011,Q1,E,F,FOOD,الغذاء,Food,1,positive,0
+H011,Q1,E,F,APPRECIATION,الشكر والرضا,Appreciation,2,positive,0
+H012,Q2,D,F,PROTECTION,الحماية والأمان,Protection and safety,1,negative,1
+H012,Q2,D,F,DISTRIBUTION,تنظيم التوزيع,Distribution process,2,negative,1
+H012,Q2,D,F,CASH,المساعدات النقدية,Cash assistance,3,negative,1
+H013,Q2,E,M,DISTRIBUTION,تنظيم التوزيع,Distribution process,1,positive,0
+H013,Q2,E,M,APPRECIATION,الشكر والرضا,Appreciation,2,positive,0
+H014,Q2,F,F,INFORMATION,المعلومات والتواصل,Information and communication,1,negative,0
+H014,Q2,F,F,DISTRIBUTION,تنظيم التوزيع,Distribution process,2,negative,0
+H015,Q2,D,M,AID_QUALITY,جودة وكمية المساعدات,Quality and quantity of aid,1,negative,0
+H015,Q2,D,M,FOOD,الغذاء,Food,2,negative,0
+H016,Q2,E,F,STAFF_CONDUCT,تعامل الطاقم,Staff conduct,1,positive,0
+H016,Q2,E,F,APPRECIATION,الشكر والرضا,Appreciation,2,positive,0
+H017,Q2,F,M,DISTRIBUTION,تنظيم التوزيع,Distribution process,1,negative,0
+H017,Q2,F,M,INFORMATION,المعلومات والتواصل,Information and communication,2,negative,0
+H018,Q2,D,F,DISTRIBUTION,تنظيم التوزيع,Distribution process,1,negative,0
+H018,Q2,D,F,PROTECTION,الحماية والأمان,Protection and safety,2,negative,0
+H019,Q2,E,M,PROTECTION,الحماية والأمان,Protection and safety,1,negative,1
+H019,Q2,E,M,STAFF_CONDUCT,تعامل الطاقم,Staff conduct,2,negative,1
+H020,Q2,F,F,AID_QUALITY,جودة وكمية المساعدات,Quality and quantity of aid,1,negative,0
+H020,Q2,F,F,SHELTER,المأوى والسكن,Shelter and housing,2,negative,0
+H021,Q2,D,M,AID_QUALITY,جودة وكمية المساعدات,Quality and quantity of aid,1,positive,0
+H021,Q2,D,M,CASH,المساعدات النقدية,Cash assistance,2,positive,0
+H022,Q3,G,F,LIVELIHOODS,العمل وسبل العيش,Work and livelihoods,1,positive,0
+H022,Q3,G,F,APPRECIATION,الشكر والرضا,Appreciation,2,positive,0
+H023,Q3,G,M,STAFF_CONDUCT,تعامل الطاقم,Staff conduct,1,negative,0
+H023,Q3,G,M,AID_QUALITY,جودة وكمية المساعدات,Quality and quantity of aid,2,negative,0
+H024,Q3,H,F,CASH,المساعدات النقدية,Cash assistance,1,negative,0
+H025,Q3,H,M,LIVELIHOODS,العمل وسبل العيش,Work and livelihoods,1,positive,0
+H025,Q3,H,M,APPRECIATION,الشكر والرضا,Appreciation,2,positive,0
+H026,Q3,G,F,INFORMATION,المعلومات والتواصل,Information and communication,1,negative,0
+H026,Q3,G,F,DISTRIBUTION,تنظيم التوزيع,Distribution process,2,negative,0
+H027,Q3,H,M,PROTECTION,الحماية والأمان,Protection and safety,1,negative,0
+H028,Q3,G,M,MENTAL_HEALTH,الدعم النفسي,Mental health and psychosocial support,1,positive,0
+H028,Q3,G,M,APPRECIATION,الشكر والرضا,Appreciation,2,positive,0
+H029,Q3,H,F,MENTAL_HEALTH,الدعم النفسي,Mental health and psychosocial support,1,negative,1
+H030,Q3,G,F,AID_QUALITY,جودة وكمية المساعدات,Quality and quantity of aid,1,negative,0

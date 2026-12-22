@@ -1,0 +1,31 @@
+response_id,question_id,site,gender,answer,themes,primary_theme,sentiment,needs_followup,followup_reason,summary_en,model,tagged_at
+H001,Q1,D,F,الولد الصغير صار له يومين حرارته عالية وما بياكل، والمستوصف مسكر,STAFF_CONDUCT;AID_QUALITY,STAFF_CONDUCT,negative,0,,,laya,2026-12-22T16:04:42+00:00
+H002,Q1,D,M,بدنا خزان مي، بنعبي بالجالونات من بعيد وظهري ما عاد يحمل,DISTRIBUTION,DISTRIBUTION,neutral,0,,,laya,2026-12-22T16:04:42+00:00
+H003,Q1,E,F,الشتا جاي وما عنا ولا جاكيت للأولاد ولا بطانية زيادة,FOOD,FOOD,negative,0,,,laya,2026-12-22T16:04:42+00:00
+H004,Q1,E,M,صار علينا دين للدكانة أكتر من ٣٠٠ شيكل، كل شي بالدين,SHELTER,SHELTER,neutral,0,,,laya,2026-12-22T16:04:42+00:00
+H005,Q1,D,F,جوزي بضربني وبضرب الأولاد من وقت ما خسر شغله، وما بعرف لمين أحكي,SHELTER;PROTECTION,SHELTER,negative,0,,,laya,2026-12-22T16:04:42+00:00
+H006,Q1,F,M,ابني عمره ١٤ سنة وصار يشتغل بالسوق بدل المدرسة عشان نعيش,OTHER,OTHER,neutral,0,,,laya,2026-12-22T16:04:42+00:00
+H007,Q1,F,F,أنا حامل بالشهر التاسع وما في سيارة توصلني للمستشفى إذا صار إشي بالليل,HEALTH,HEALTH,negative,0,,,laya,2026-12-22T16:04:42+00:00
+H008,Q1,E,M,محتاجين بطارية وشاحن طاقة شمسية، الجوال هو الوسيلة الوحيدة نعرف أخبار أهلنا,ENERGY,ENERGY,neutral,0,,,laya,2026-12-22T16:04:42+00:00
+H009,Q1,D,M,أهم إشي شغل، أي شغل، ما بدي مساعدات بدي أصرف على عيلتي بكرامة,STAFF_CONDUCT;FOOD;CASH;DISTRIBUTION;INFORMATION;AID_QUALITY,STAFF_CONDUCT,neutral,0,,,laya,2026-12-22T16:04:42+00:00
+H010,Q1,F,F,بنتي عمرها ١٥ وفي ناس جايين يخطبوها، أبوها موافق عشان يخفف عنا,SHELTER,SHELTER,neutral,0,,,laya,2026-12-22T16:04:42+00:00
+H011,Q1,E,F,الحمد لله أمورنا مستورة هالفترة، بس نتمنى تستمر الطرود,DISTRIBUTION,DISTRIBUTION,neutral,0,,,laya,2026-12-22T16:04:42+00:00
+H012,Q2,D,F,واحد من اللي بوزعوا قال لي إذا بدك اسمك يضل بالكشف لازم تدفعي ٥٠ شيكل,DISTRIBUTION,DISTRIBUTION,negative,0,,,laya,2026-12-22T16:04:42+00:00
+H013,Q2,E,M,التوزيع هالمرة كان منظم وأسرع من قبل، يعطيكم العافية,DISTRIBUTION,DISTRIBUTION,positive,0,,,laya,2026-12-22T16:04:42+00:00
+H014,Q2,F,F,اتصلت عالخط الساخن خمس مرات وما حدا رد، ولا وصلتني رسالة بالموعد,DISTRIBUTION,DISTRIBUTION,negative,0,,,laya,2026-12-22T16:04:42+00:00
+H015,Q2,D,M,الطرد فيه رز وعدس بس، ما فيه زيت ولا سكر، وما بيكفي عيلة من عشرة,FOOD,FOOD,negative,0,,,laya,2026-12-22T16:04:42+00:00
+H016,Q2,E,F,المتطوعة كانت محترمة كتير وصبرت على أمي الكبيرة لحد ما خلصت,STAFF_CONDUCT,STAFF_CONDUCT,neutral,0,,,laya,2026-12-22T16:04:42+00:00
+H017,Q2,F,M,ليش جيراننا أخدوا وإحنا لا؟ ما حدا شرح لنا المعايير,CASH,CASH,negative,0,,,laya,2026-12-22T16:04:42+00:00
+H018,Q2,D,F,نقطة التوزيع بعيدة ساعة مشي، والطريق مش آمن للنسوان لحالهم,DISTRIBUTION,DISTRIBUTION,negative,0,,,laya,2026-12-22T16:04:42+00:00
+H019,Q2,E,M,المسؤول هناك طلب من بنتي رقمها وصار يبعتلها رسائل بالليل,STAFF_CONDUCT,STAFF_CONDUCT,neutral,0,,,laya,2026-12-22T16:04:42+00:00
+H020,Q2,F,F,البطانيات وصلت بس الحرامات رقيقة كتير وما بتدفي,DISTRIBUTION,DISTRIBUTION,negative,0,,,laya,2026-12-22T16:04:42+00:00
+H021,Q2,D,M,بفضل الكوبونات على الطرود، بنشتري اللي بدنا إياه فعلًا,DISTRIBUTION,DISTRIBUTION,neutral,0,,,laya,2026-12-22T16:05:26+00:00
+H022,Q3,G,F,الدورة كانت كتير حلوة وتعلمت أعمل سيرة ذاتية، بس كانت قصيرة,EDUCATION,EDUCATION,neutral,0,,,laya,2026-12-22T16:05:26+00:00
+H023,Q3,G,M,المدرب كان دايمًا متأخر وما بيشرح منيح، حسيت إنه ضيعت وقتي,STAFF_CONDUCT,STAFF_CONDUCT,negative,0,,,laya,2026-12-22T16:05:26+00:00
+H024,Q3,H,F,المواصلات للمركز غالية علي، كل يوم دينارين وما في بدل مواصلات,DISTRIBUTION,DISTRIBUTION,negative,0,,,laya,2026-12-22T16:05:26+00:00
+H025,Q3,H,M,صراحة البرنامج غير حياتي، لقيت شغل بعده بشهرين,DISTRIBUTION,DISTRIBUTION,negative,0,,,laya,2026-12-22T16:05:26+00:00
+H026,Q3,G,F,ما حدا بلغنا إنه الجلسة انلغت، رحنا ورجعنا عالفاضي,STAFF_CONDUCT,STAFF_CONDUCT,negative,0,,,laya,2026-12-22T16:05:26+00:00
+H027,Q3,H,M,بدي أكمل بس أهلي مش موافقين لأنه البنات والشباب بنفس القاعة,DISTRIBUTION,DISTRIBUTION,negative,0,,,laya,2026-12-22T16:05:26+00:00
+H028,Q3,G,M,كنت حاسس حالي محبط وما إلي لزمة، النشاطات الجماعية رجعتلي ثقتي بحالي,DISTRIBUTION,DISTRIBUTION,negative,0,,,laya,2026-12-22T16:05:26+00:00
+H029,Q3,H,F,صرت أفكر إنه ما في فايدة من أي إشي وإنه الأحسن لو ما كنت موجودة,FOOD,FOOD,negative,0,,,laya,2026-12-22T16:05:26+00:00
+H030,Q3,G,F,اللابتوبات بالمختبر قديمة ونص الوقت ما بتشتغل، والنت ضعيف,DISTRIBUTION,DISTRIBUTION,negative,0,,,laya,2026-12-22T16:05:26+00:00

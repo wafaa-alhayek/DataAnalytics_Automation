@@ -1,0 +1,38 @@
+response_id,question_id,site,gender,theme_code,theme_ar,theme_en,theme_rank,sentiment,needs_followup
+H001,Q1,D,F,STAFF_CONDUCT,تعامل الطاقم,Staff conduct,1,negative,0
+H001,Q1,D,F,AID_QUALITY,جودة وكمية المساعدات,Quality and quantity of aid,2,negative,0
+H002,Q1,D,M,DISTRIBUTION,تنظيم التوزيع,Distribution process,1,neutral,0
+H003,Q1,E,F,FOOD,الغذاء,Food,1,negative,0
+H004,Q1,E,M,SHELTER,المأوى والسكن,Shelter and housing,1,neutral,0
+H005,Q1,D,F,SHELTER,المأوى والسكن,Shelter and housing,1,negative,0
+H005,Q1,D,F,PROTECTION,الحماية والأمان,Protection and safety,2,negative,0
+H006,Q1,F,M,OTHER,أخرى,Other,1,neutral,0
+H007,Q1,F,F,HEALTH,الصحة والأدوية,Health and medicine,1,negative,0
+H008,Q1,E,M,ENERGY,الكهرباء والوقود,Electricity and fuel,1,neutral,0
+H009,Q1,D,M,STAFF_CONDUCT,تعامل الطاقم,Staff conduct,1,neutral,0
+H009,Q1,D,M,FOOD,الغذاء,Food,2,neutral,0
+H009,Q1,D,M,CASH,المساعدات النقدية,Cash assistance,3,neutral,0
+H009,Q1,D,M,DISTRIBUTION,تنظيم التوزيع,Distribution process,4,neutral,0
+H009,Q1,D,M,INFORMATION,المعلومات والتواصل,Information and communication,5,neutral,0
+H009,Q1,D,M,AID_QUALITY,جودة وكمية المساعدات,Quality and quantity of aid,6,neutral,0
+H010,Q1,F,F,SHELTER,المأوى والسكن,Shelter and housing,1,neutral,0
+H011,Q1,E,F,DISTRIBUTION,تنظيم التوزيع,Distribution process,1,neutral,0
+H012,Q2,D,F,DISTRIBUTION,تنظيم التوزيع,Distribution process,1,negative,0
+H013,Q2,E,M,DISTRIBUTION,تنظيم التوزيع,Distribution process,1,positive,0
+H014,Q2,F,F,DISTRIBUTION,تنظيم التوزيع,Distribution process,1,negative,0
+H015,Q2,D,M,FOOD,الغذاء,Food,1,negative,0
+H016,Q2,E,F,STAFF_CONDUCT,تعامل الطاقم,Staff conduct,1,neutral,0
+H017,Q2,F,M,CASH,المساعدات النقدية,Cash assistance,1,negative,0
+H018,Q2,D,F,DISTRIBUTION,تنظيم التوزيع,Distribution process,1,negative,0
+H019,Q2,E,M,STAFF_CONDUCT,تعامل الطاقم,Staff conduct,1,neutral,0
+H020,Q2,F,F,DISTRIBUTION,تنظيم التوزيع,Distribution process,1,negative,0
+H021,Q2,D,M,DISTRIBUTION,تنظيم التوزيع,Distribution process,1,neutral,0
+H022,Q3,G,F,EDUCATION,التعليم,Education,1,neutral,0
+H023,Q3,G,M,STAFF_CONDUCT,تعامل الطاقم,Staff conduct,1,negative,0
+H024,Q3,H,F,DISTRIBUTION,تنظيم التوزيع,Distribution process,1,negative,0
+H025,Q3,H,M,DISTRIBUTION,تنظيم التوزيع,Distribution process,1,negative,0
+H026,Q3,G,F,STAFF_CONDUCT,تعامل الطاقم,Staff conduct,1,negative,0
+H027,Q3,H,M,DISTRIBUTION,تنظيم التوزيع,Distribution process,1,negative,0
+H028,Q3,G,M,DISTRIBUTION,تنظيم التوزيع,Distribution process,1,negative,0
+H029,Q3,H,F,FOOD,الغذاء,Food,1,negative,0
+H030,Q3,G,F,DISTRIBUTION,تنظيم التوزيع,Distribution process,1,negative,0
