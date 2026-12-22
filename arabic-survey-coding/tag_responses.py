@@ -270,6 +270,84 @@ class LayaTagger:
         return 0.0
 
 
+class OllamaTagger:
+    """An open model run on the client's own computer through Ollama
+    (https://ollama.com). Nothing leaves the machine: the answers go to
+    localhost only. One answer per call, because small models code one
+    answer more reliably than a batch of twenty.
+
+        ollama pull gemma4:e4b
+        python tag_responses.py --local
+    """
+
+    def __init__(self, model, codebook, host="http://127.0.0.1:11434"):
+        self.model = model
+        self.host = host.rstrip("/")
+        self.system = build_instructions(codebook) + (
+            "\nReturn one JSON object with the keys response_id, themes, sentiment, "
+            "needs_followup, followup_reason, summary_en.")
+        item = response_schema(codebook)["items"]
+        self.schema = _lower_types(item)
+        self.tokens_in = 0
+        self.tokens_out = 0
+
+    def _call(self, body):
+        import urllib.error
+        import urllib.request
+
+        req = urllib.request.Request(
+            self.host + "/api/chat", data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
+            headers={"Content-Type": "application/json"})
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=600) as resp:
+                    return json.load(resp)
+            except urllib.error.HTTPError as e:
+                raise SystemExit(f"Ollama error {e.code}: {e.read().decode('utf-8', 'replace')}"
+                                 f"\nIs the model pulled? Run: ollama pull {self.model}")
+            except (urllib.error.URLError, TimeoutError) as e:
+                err = e
+            time.sleep(2 ** (attempt + 1))
+        raise SystemExit(f"Can't reach Ollama at {self.host} ({err}). Start the Ollama app "
+                         "or run `ollama serve`, then rerun to resume.")
+
+    def tag(self, batch):
+        out = []
+        for r in batch:
+            payload = {"response_id": r["response_id"], "question": r.get("question_text", ""),
+                       "answer": r["answer"]}
+            data = self._call({
+                "model": self.model, "stream": False, "think": False,
+                "format": self.schema,
+                "options": {"temperature": 0, "num_ctx": 4096},
+                "messages": [{"role": "system", "content": self.system},
+                             {"role": "user", "content": "Code this answer:\n"
+                              + json.dumps(payload, ensure_ascii=False)}],
+            })
+            self.tokens_in += data.get("prompt_eval_count", 0)
+            self.tokens_out += data.get("eval_count", 0)
+            try:
+                res = json.loads(data["message"]["content"])
+            except (KeyError, json.JSONDecodeError):
+                print(f"  {r['response_id']}: model returned no valid JSON", file=sys.stderr)
+                continue
+            res["response_id"] = r["response_id"]
+            out.append(res)
+        return out
+
+    def cost(self):
+        return 0.0
+
+
+def _lower_types(schema):
+    """Gemini's schema uses upper-case type names; JSON Schema (Ollama) wants lower case."""
+    if isinstance(schema, dict):
+        return {k: (v.lower() if k == "type" else _lower_types(v)) for k, v in schema.items()}
+    if isinstance(schema, list):
+        return [_lower_types(x) for x in schema]
+    return schema
+
+
 # Keyword baseline: a cheap, offline stand-in for testing the pipeline, and a
 # reference point that shows how much better the model does.
 KEYWORDS = {
@@ -349,6 +427,10 @@ def main():
     ap.add_argument("--mock", action="store_true", help="use the offline keyword baseline")
     ap.add_argument("--jev", action="store_true", help="use TypeSafe's Jev via OpenRouter instead of Gemini")
     ap.add_argument("--laya", action="store_true", help="use the open-source Laya model locally instead of Gemini")
+    ap.add_argument("--local", action="store_true",
+                    help="use an open model on this computer through Ollama (data stays on the machine)")
+    ap.add_argument("--local-model", default="gemma4:e4b", help="Ollama model for --local")
+    ap.add_argument("--ollama-host", default="http://127.0.0.1:11434")
     ap.add_argument("--jev-model", default="typesafe/jev-latest")
     ap.add_argument("--threshold", type=float, default=0.5,
                     help="Jev/Laya: yes-probability needed to add a theme or a follow-up flag")
@@ -361,6 +443,8 @@ def main():
         tagger = KeywordTagger()
     elif args.jev:
         tagger = JevTagger(args.jev_model, codebook, args.threshold)
+    elif args.local:
+        tagger = OllamaTagger(args.local_model, codebook, args.ollama_host)
     elif args.laya:
         tagger = LayaTagger(codebook, args.threshold)
     else:
@@ -368,7 +452,8 @@ def main():
             ap.error("--project is required unless --mock is used")
         tagger = GeminiTagger(args.project, args.location, args.model, codebook)
 
-    out = Path(args.out or HERE / "data" / f"tagged_{tagger.model.split('/')[-1]}.csv")
+    name = tagger.model.split('/')[-1].replace(":", "-")
+    out = Path(args.out or HERE / "data" / f"tagged_{name}.csv")
     rows = [r for r in read_rows(args.input) if r.get("answer", "").strip()]
     if args.limit:
         rows = rows[:args.limit]
@@ -392,6 +477,9 @@ def main():
                     continue
                 themes = [c for c in res.get("themes", []) if c in valid] or ["OTHER"]
                 themes = list(dict.fromkeys(themes))
+                # The codebook says OTHER is only for answers nothing else fits;
+                # small models often add it beside real themes, so enforce it here.
+                themes = [c for c in themes if c != "OTHER"] or ["OTHER"]
                 w.writerow({
                     "response_id": r["response_id"],
                     "question_id": r.get("question_id", ""),
@@ -415,6 +503,9 @@ def main():
     print(f"Wrote {out} and {long_path}")
     if isinstance(tagger, GeminiTagger):
         print(f"Tokens: {tagger.tokens_in} in, {tagger.tokens_out} out, about ${tagger.cost():.4f}")
+    elif isinstance(tagger, OllamaTagger):
+        print(f"Ran on this computer with {tagger.model}: {tagger.tokens_in} tokens in, "
+              f"{tagger.tokens_out} out, no data sent anywhere")
     elif isinstance(tagger, JevTagger):
         print(f"Tokens: {tagger.tokens_in} in, about ${tagger.cost():.4f}")
 

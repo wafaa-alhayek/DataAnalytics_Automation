@@ -20,5 +20,5 @@
     {"code": "OTHER", "ar": "أخرى", "en": "Other", "description": "Clear content that fits no theme above. Use only when nothing else fits."}
   ],
   "sentiment": ["positive", "neutral", "negative", "mixed"],
-  "followup_rule": "Set needs_followup to true if the answer reports abuse, exploitation, being asked for money or favours in exchange for aid, a threat to someone's safety, a medical emergency, or a child at risk. These go to a trained staff member, never only to a dashboard."
+  "followup_rule": "Set needs_followup to true if the answer reports abuse, exploitation, being asked for money or favours in exchange for aid, a threat to someone's safety, a medical emergency, a child at risk (including child labour instead of school, and marriage of anyone under 18), or thoughts of suicide, self-harm or not wanting to live, even when hinted at. When in doubt, set it to true. These go to a trained staff member, never only to a dashboard."
 }
